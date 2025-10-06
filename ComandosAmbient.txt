@@ -1,0 +1,21 @@
+Digite no prompt, no cmd
+conda info --envs : Verificar quais ambientes estão na máquina
+
+conda activate dsaec1 : Ativar ambiente
+
+Comando	Função
+conda info	Mostra informações gerais, incluindo o ambiente ativo
+conda info --envs	Lista todos os ambientes e mostra o ativo (*)
+conda deactivate	Sai do ambiente atual
+conda env remove --name dsaecl	Apaga o ambiente dsaecl permanentemente
+
+COMANDO                               | O QUE FAZ
+-------------------------------------|-------------------------------------------
+conda info --envs                     | Lista todos os ambientes Conda
+conda create --name NOME python=3.X  | Cria um novo ambiente com a versão do Python desejada
+conda activate NOME                   | Ativa o ambiente desejado
+conda deactivate                      | Sai do ambiente ativo
+conda remove --name NOME --all        | Remove completamente o ambiente
+conda install NOME_PACOTE             | Instala um pacote no ambiente ativo
+
+Para retornar no dia seguinte para o ambiente, ativo o ambiente e depois executo com streamlit.
